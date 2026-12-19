@@ -26,7 +26,7 @@ bluetooth-auto-recovery==1.6.4
 bluetooth-data-tools==1.29.24
 boto3==1.44.22
 botocore==1.44.22
-btsocket==0.3.0
+btsocket==0.3.1
 certifi==2026.10.23
 cffi==2.1.1
 charset-normalizer==3.5.3
