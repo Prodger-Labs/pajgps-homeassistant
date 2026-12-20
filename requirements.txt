@@ -97,7 +97,7 @@ typing-extensions==4.16.0
 tzdata==2026.6
 uart-devices==0.1.1
 ulid-transform==2.2.9
-urllib3==2.8.0
+urllib3==2.8.1
 usb-devices==0.5.1
 uv==0.13.13
 voluptuous==0.16.0
