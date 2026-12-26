@@ -1,4 +1,4 @@
-acme==5.7.0
+acme==5.12.1
 aiodns==4.0.4
 aiogithubapi==26.0.0
 aiohappyeyeballs==2.7.1
