@@ -18,7 +18,7 @@ attrs==26.1.0
 audioop-lts==0.3.1
 awesomeversion==25.8.0
 backoff==2.2.1
-bcrypt==5.0.0
+bcrypt==5.1.0
 bleak-retry-connector==4.7.1
 bleak==3.1.0
 bluetooth-adapters==2.4.0
